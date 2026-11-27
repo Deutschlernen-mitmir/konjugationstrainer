@@ -1,0 +1,2 @@
+# konjugationstrainer
+Online-Konjugationstrainer für Deutschlernende
